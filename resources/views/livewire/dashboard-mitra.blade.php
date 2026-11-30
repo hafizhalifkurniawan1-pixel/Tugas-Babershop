@@ -1,0 +1,35 @@
+<div class="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+        <div class="bg-white overflow-hidden shadow-lg rounded-2xl p-6 mb-8">
+            <h1 class="text-3xl font-extrabold text-gray-900">Dashboard Mitra</h1>
+            @if($mitra)
+                <p class="mt-2 text-lg text-gray-600">Selamat datang di <strong>{{ $mitra->nama_barbershop }}</strong></p>
+            @else
+                <p class="mt-2 text-lg text-red-600">Anda belum memiliki data Barbershop. Silakan hubungi Admin.</p>
+            @endif
+        </div>
+
+        @if($mitra)
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow border border-gray-100">
+                    <h2 class="text-xl font-bold text-gray-800 mb-2">Kelola Layanan</h2>
+                    <p class="text-sm text-gray-500 mb-4">Tambah, ubah, atau hapus layanan barbershop Anda.</p>
+                    <a href="{{ route('mitra.layanan') }}" class="block text-center w-full py-2 px-4 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition">Buka Layanan</a>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow border border-gray-100">
+                    <h2 class="text-xl font-bold text-gray-800 mb-2">Kelola Kapster</h2>
+                    <p class="text-sm text-gray-500 mb-4">Atur data kapster dan jadwal ketersediaan mereka.</p>
+                    <button class="w-full py-2 px-4 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition">Buka Kapster</button>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow border border-gray-100">
+                    <h2 class="text-xl font-bold text-gray-800 mb-2">Reservasi Masuk</h2>
+                    <p class="text-sm text-gray-500 mb-4">Lihat dan proses pesanan dari pelanggan.</p>
+                    <a href="{{ route('mitra.reservasi') }}" class="block text-center w-full py-2 px-4 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition">Buka Reservasi</a>
+                </div>
+            </div>
+        @endif
+    </div>
+</div>
+
