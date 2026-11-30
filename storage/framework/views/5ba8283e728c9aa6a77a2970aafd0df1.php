@@ -32,8 +32,5 @@
             </div>
         <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
     </div>
-</div>
-
-
-
+<div class="mt-8"><a href="<?php echo e(route('mitra.profil')); ?>" class="block text-center w-full py-2 px-4 bg-gray-800 text-white rounded-lg hover:bg-gray-900 transition">Profil Barbershop</a></div></div>
 <?php /**PATH D:\ServBay\www\barbershop-app\resources\views/livewire/dashboard-mitra.blade.php ENDPATH**/ ?>

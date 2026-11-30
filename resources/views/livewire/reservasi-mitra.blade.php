@@ -2,7 +2,7 @@
     <div class="max-w-7xl mx-auto">
         <!-- Header -->
         <div class="bg-white overflow-hidden shadow-lg rounded-2xl p-6 mb-8">
-            <h1 class="text-3xl font-extrabold text-gray-900">Reservasi Masuk</h1>
+            <div class="flex justify-between items-center"><h1 class="text-3xl font-extrabold text-gray-900">Reservasi Masuk</h1><a href="{{ route('mitra.dashboard') }}" class="text-indigo-600 hover:text-indigo-800 font-medium">&larr; Kembali ke Dashboard</a></div>
             <p class="mt-2 text-sm text-gray-500">Kelola pesanan dari pelanggan Anda.</p>
         </div>
 

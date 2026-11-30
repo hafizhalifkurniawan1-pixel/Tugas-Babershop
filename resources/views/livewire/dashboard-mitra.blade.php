@@ -31,7 +31,4 @@
             </div>
         @endif
     </div>
-</div>
-
-
-
+<div class="mt-8"><a href="{{ route('mitra.profil') }}" class="block text-center w-full py-2 px-4 bg-gray-800 text-white rounded-lg hover:bg-gray-900 transition">Profil Barbershop</a></div></div>

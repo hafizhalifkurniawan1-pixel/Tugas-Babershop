@@ -2,7 +2,7 @@
 <div class="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
     <div class="max-w-5xl mx-auto">
         <div class="bg-white overflow-hidden shadow-lg rounded-2xl p-6 mb-8">
-            <h1 class="text-3xl font-extrabold text-gray-900">Kelola Jadwal Kapster</h1>
+            <div class="flex justify-between items-center"><h1 class="text-3xl font-extrabold text-gray-900">Kelola Jadwal Kapster</h1><a href="<?php echo e(route('mitra.dashboard')); ?>" class="text-indigo-600 hover:text-indigo-800 font-medium">&larr; Kembali ke Dashboard</a></div>
             <p class="mt-2 text-sm text-gray-500">Atur hari dan jam kerja kapster Anda.</p>
         </div>
 
@@ -120,4 +120,5 @@ unset($__errorArgs, $__bag); ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendB
             </div>
         <?php endif; ?><?php if(\Livewire\Mechanisms\ExtendBlade\ExtendBlade::isRenderingLivewireComponent()): ?><!--[if ENDBLOCK]><![endif]--><?php endif; ?>
     </div>
-</div><?php /**PATH D:\ServBay\www\barbershop-app\resources\views/livewire/kelola-jadwal.blade.php ENDPATH**/ ?>
+</div>
+<?php /**PATH D:\ServBay\www\barbershop-app\resources\views/livewire/kelola-jadwal.blade.php ENDPATH**/ ?>

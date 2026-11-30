@@ -1,7 +1,7 @@
 <div class="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
     <div class="max-w-5xl mx-auto">
         <div class="bg-white overflow-hidden shadow-lg rounded-2xl p-6 mb-8">
-            <h1 class="text-3xl font-extrabold text-gray-900">Kelola Layanan</h1>
+            <div class="flex justify-between items-center"><h1 class="text-3xl font-extrabold text-gray-900">Kelola Layanan</h1><a href="{{ route('mitra.dashboard') }}" class="text-indigo-600 hover:text-indigo-800 font-medium">&larr; Kembali ke Dashboard</a></div>
             <p class="mt-2 text-sm text-gray-500">Tambah, ubah, atau hapus layanan barbershop Anda.</p>
         </div>
 
