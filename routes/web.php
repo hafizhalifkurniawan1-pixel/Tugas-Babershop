@@ -21,3 +21,5 @@ use App\Livewire\DashboardAdmin;
 Route::get('/admin', DashboardAdmin::class)->middleware('auth')->name('admin.dashboard');
 use App\Livewire\ReservasiMitra;
 Route::get('/mitra/reservasi', ReservasiMitra::class)->middleware('auth')->name('mitra.reservasi');
+use App\Livewire\KelolaJadwal;
+Route::get('/mitra/jadwal', KelolaJadwal::class)->middleware('auth')->name('mitra.jadwal');
