@@ -10,7 +10,6 @@ class UserSeeder extends Seeder
 {
     public function run(): void
     {
-        // 1. Admin
         User::create([
             'nama' => 'Admin Sistem',
             'email' => 'admin@barbershop.test',
@@ -19,7 +18,6 @@ class UserSeeder extends Seeder
             'status' => 'aktif',
         ]);
 
-        // 2. Pemilik Barbershop (Mitra)
         User::create([
             'nama' => 'Budi Pemilik',
             'email' => 'mitra@barbershop.test',
@@ -28,7 +26,6 @@ class UserSeeder extends Seeder
             'status' => 'aktif',
         ]);
 
-        // 3. Kapster
         User::create([
             'nama' => 'Joko Kapster',
             'email' => 'kapster@barbershop.test',
@@ -37,12 +34,27 @@ class UserSeeder extends Seeder
             'status' => 'aktif',
         ]);
 
-        // 4. Pelanggan
         User::create([
             'nama' => 'Andi Pelanggan',
             'email' => 'pelanggan@barbershop.test',
             'password' => Hash::make('password'),
             'role' => 'pelanggan',
+            'status' => 'aktif',
+        ]);
+
+        User::create([
+            'nama' => 'Andi Pemilik',
+            'email' => 'mitra2@barbershop.test',
+            'password' => Hash::make('password'),
+            'role' => 'mitra',
+            'status' => 'aktif',
+        ]);
+
+        User::create([
+            'nama' => 'Rizky Pemilik',
+            'email' => 'mitra3@barbershop.test',
+            'password' => Hash::make('password'),
+            'role' => 'mitra',
             'status' => 'aktif',
         ]);
     }
