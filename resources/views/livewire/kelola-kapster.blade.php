@@ -1,5 +1,12 @@
-<div class="max-w-5xl mx-auto py-8 px-4">
-    <h1 class="text-2xl font-bold text-gray-800 mb-6">Kelola Kapster</h1>
+<div class="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto">
+        <div class="bg-white overflow-hidden shadow-lg rounded-2xl p-6 mb-8">
+            <div class="flex justify-between items-center">
+                <h1 class="text-3xl font-extrabold text-gray-900">Kelola Kapster</h1>
+                <a href="{{ route('mitra.dashboard') }}" class="text-indigo-600 hover:text-indigo-800 font-medium">&larr; Kembali ke Dashboard</a>
+            </div>
+            <p class="mt-2 text-sm text-gray-500">Tambah, ubah, atau hapus data kapster barbershop Anda.</p>
+        </div>
 
     @if (session()->has('message'))
         <div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mb-4">
@@ -92,4 +99,5 @@
             </tbody>
         </table>
     </div>
+</div>
 </div>

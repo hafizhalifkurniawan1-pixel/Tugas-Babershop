@@ -20,7 +20,7 @@
                 <div class="bg-white p-6 rounded-2xl shadow border border-gray-100">
                     <h2 class="text-xl font-bold text-gray-800 mb-2">Kelola Kapster</h2>
                     <p class="text-sm text-gray-500 mb-4">Atur data kapster dan jadwal ketersediaan mereka.</p>
-                    <button class="w-full py-2 px-4 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition">Buka Kapster</button><a href="{{ route('mitra.jadwal') }}" class="block text-center w-full py-2 px-4 bg-green-600 text-white rounded-lg hover:bg-green-700 transition mt-2">Kelola Jadwal</a>
+                    <a href="{{ route('mitra.kapster') }}" class="block text-center w-full py-2 px-4 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition">Buka Kapster</a><a href="{{ route('mitra.jadwal') }}" class="block text-center w-full py-2 px-4 bg-green-600 text-white rounded-lg hover:bg-green-700 transition mt-2">Kelola Jadwal</a>
                 </div>
 
                 <div class="bg-white p-6 rounded-2xl shadow border border-gray-100">
